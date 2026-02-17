@@ -124,6 +124,7 @@ public class Main {
 
                 // Dancing
                 if(answer == 1) {
+                    String dancingDescription = "";
 
                 } else {
                     // Go through glass door into Atrium
